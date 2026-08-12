@@ -1,42 +1,22 @@
-# Python
 __pycache__/
 *.py[cod]
-*.pyo
 
-# Virtual environment
 venv/
 .venv/
 env/
 
-# Environment variables / secrets
 .env
 .env.*
 !.env.example
 
-# Streamlit
 .streamlit/secrets.toml
 
-# IDE
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
 *.log
-
-# Generated files
-*.html
-*.png
-*.jpg
-*.jpeg
-
-# Python cache
 .pytest_cache/
 .mypy_cache/
 
-# Local database backups
-*.db-shm
-*.db-wal
+.DS_Store
+Thumbs.db
